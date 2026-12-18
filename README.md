@@ -28,6 +28,4 @@ Since then, it continued its activities as a subforum of the DLM Forum (https://
 
 ## Contributing
 
-If there's something you want to ask us or discuss with us, please see if it fits within an existing issue. If not, please post it as a new issue.
-
-> **Note**: The group isn't staffed to handle your comments immediately, but we will see them and respond. Thank you for your patience.
+If there's something you want to ask us or are willing to contribute to the subforum, please contact us via [abd@dlmforum.eu](abd@dlmforum.eu) 
