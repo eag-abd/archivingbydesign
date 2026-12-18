@@ -28,4 +28,4 @@ Since then, it continued its activities as a subforum of the DLM Forum (https://
 
 ## Contributing
 
-If there's something you want to ask us or are interested in contributing to the subforum, please contact us via [abd@dlmforum.eu](abd@dlmforum.eu) 
+If there's something you want to ask us or are interested in contributing to the work of the subforum, please contact us via [abd@dlmforum.eu](abd@dlmforum.eu) 
